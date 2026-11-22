@@ -3,3 +3,4 @@ dia,fecha,escrito_utc,razon
 20757,2026-10-31,2026-10-31 23:53:10,"la tarea no escribio pronostico: fue rechazada por condicion de energia (LastTaskResult 0x800710E0, StopIfGoingOnBatteries) y no habia WakeToRun. Arreglado en los ajustes de la tarea"
 20776,2026-11-19,2026-11-19 18:29:54,son las 18:29 UTC y el tope es la 01:00 UTC. El dia que habria que pronosticar lleva 18h29 corridos: ya no es un pronostico
 20778,2026-11-21,2026-11-21 00:10:18,escrito pero SIN SELLAR: git fallo
+20779,2026-11-22,2026-11-22 00:10:16,escrito pero SIN SELLAR: git fallo
