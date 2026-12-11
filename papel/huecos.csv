@@ -20,3 +20,6 @@ dia,fecha,escrito_utc,razon
 20793,2026-12-06,2026-12-06 00:10:17,escrito pero SIN SELLAR: git fallo
 20794,2026-12-07,2026-12-07 21:03:09,son las 21:02 UTC y el tope es la 01:00 UTC. El dia que habria que pronosticar lleva 21h02 corridos: ya no es un pronostico
 20795,2026-12-08,2026-12-08 00:10:16,escrito pero SIN SELLAR: git fallo
+20796,2026-12-09,2026-12-11 20:46:29,sin registro: la tarea no corrio ese dia
+20797,2026-12-10,2026-12-11 20:46:29,sin registro: la tarea no corrio ese dia
+20798,2026-12-11,2026-12-11 20:56:42,son las 20:56 UTC y el tope es la 01:00 UTC. El dia que habria que pronosticar lleva 20h56 corridos: ya no es un pronostico
