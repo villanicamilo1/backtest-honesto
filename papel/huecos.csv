@@ -30,3 +30,5 @@ dia,fecha,escrito_utc,razon
 20812,2026-12-25,2026-12-25 17:51:29,son las 17:51 UTC y el tope es la 01:00 UTC. El dia que habria que pronosticar lleva 17h51 corridos: ya no es un pronostico
 20814,2026-12-27,2026-12-27 03:58:52,son las 03:58 UTC y el tope es la 01:00 UTC. El dia que habria que pronosticar lleva 3h58 corridos: ya no es un pronostico
 20815,2026-12-28,2026-12-28 05:04:56,son las 05:04 UTC y el tope es la 01:00 UTC. El dia que habria que pronosticar lleva 5h04 corridos: ya no es un pronostico
+20817,2026-12-30,2026-12-31 03:28:33,sin registro: la tarea no corrio ese dia
+20818,2026-12-31,2026-12-31 03:28:45,son las 03:28 UTC y el tope es la 01:00 UTC. El dia que habria que pronosticar lleva 3h28 corridos: ya no es un pronostico
